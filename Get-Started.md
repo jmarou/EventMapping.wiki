@@ -3,9 +3,10 @@ In order to be able to make API calls to the twitter API you must have a bearer 
 
 See how to inquire twitter API token: [Twitter API v2](https://developer.twitter.com/en/docs/twitter-api/getting-started/getting-access-to-the-twitter-api)
 
-In this project the API token is saved as environment variable 'TOKEN'. (see: os.getenv('TOKEN')).
+The end point used for fetching and pulling the tweets is: [Timelines ](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/quick-start). With free account, this endpoint fetches the last 3200 tweets.
 
-The end point used for fetching and pulling the tweets is: [Timelines ](https://developer.twitter.com/en/docs/twitter-api/tweets/timelines/quick-start)
+1. Save the Token saved as environment variable 'TOKEN'. Using python venv go to {env_name}/bin/activate and paste export TOKEN=xxxxxxxxxxxxxx
+
 
 ## 2. How to install backend
 Backend: [Python](https://www.python.org/), [Flask](https://flask.palletsprojects.com/en/2.0.x/), [PostgreSQL](https://www.postgresql.org/), [PostGIS](https://postgis.net/).
