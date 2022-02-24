@@ -25,9 +25,10 @@ We recommend using a virtual python environment such as [venv](https://docs.pyth
 5. Download and install the PostGIS extension (see [here](https://postgis.net/install/))
 6. Inside the eventmapping DB run the following command: `CREATE EXTENSION postgis;`
 
-## 4. Initialize the Database
-1. `python3 initialize.py`
-Note: The initialization of the database takes a lot of time! (limit of http requests to OpenStreetMap geocoder)
+## 4. Create and populate DB tables 
+1. `python3 models.py`
+2. `python3 functions.py`
+Note: The population of the database takes a lot of time! (limit of http requests to OpenStreetMap geocoder)
 
 ## 5. Install the front end 
 Front end: [React.js](https://reactjs.org/), [Leaflet.js](https://leafletjs.com/).
