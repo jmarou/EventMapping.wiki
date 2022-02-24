@@ -1,1 +1,0 @@
-# Next : [Get Started](https://github.com/jmarou/EventMapping/wiki/Get-Started)
