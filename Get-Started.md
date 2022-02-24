@@ -10,7 +10,7 @@ The end point used for fetching and pulling the tweets is: [Timelines ](https://
 
 ## 2. How to install backend
 Backend: [Python](https://www.python.org/), [Flask](https://flask.palletsprojects.com/en/2.0.x/), [PostgreSQL](https://www.postgresql.org/), [PostGIS](https://postgis.net/).
-To install go to flask-server folder and run (with [pip](https://pip.pypa.io/en/stable/): 
+To install go to flask-server folder and run (with [pip](https://pip.pypa.io/en/stable/)): 
 
 * `pip install -r requirements.txt`
 
@@ -21,13 +21,13 @@ We recommend using a virtual python environment such as [venv](https://docs.pyth
 1. `sudo apt update`
 2. `sudo apt install postgresql postgresql-contrib`
 3. `sudo start postgresql service`
-4. Create a database (e.g. eventmapping), a role (e.g. testuser) and a password (e.g. testpassword)
+4. Create a database called eventmapping, a role (testuser) and a password (testpassword)
 5. Download and install the PostGIS extension (see [here](https://postgis.net/install/))
-6. In the eventmapping DB run the following command: `CREATE EXTENSION postgis;`
+6. Inside the eventmapping DB run the following command: `CREATE EXTENSION postgis;`
 
 ## 4. Initialize the Database
 1. `python3 initialize.py`
-Note: The initialization of the database takes a lot of time! (because of the use limit of gecoder.osm())
+Note: The initialization of the database takes a lot of time! (limit of http requests to OpenStreetMap geocoder)
 
 ## 5. Install the front end 
 Front end: [React.js](https://reactjs.org/), [Leaflet.js](https://leafletjs.com/).
@@ -41,5 +41,5 @@ To install cd to client and run (with [npm](https://www.npmjs.com/)):
 To run the application (in localhost), from the flask-server folder run the following command:
 
 * `python3 server.py`
-Runs the app in the development mode.\
+
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
